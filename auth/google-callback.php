@@ -126,7 +126,7 @@ try {
 
 } catch (Throwable $e) {
     error_log('Google OAuth error: ' . $e->getMessage());
-    header('Location: ' . BASE_URL . '/login.php?error=oauth');
+    header('Location: ' . BASE_URL . '/index.php?error=oauth');
     exit;
 }
 
